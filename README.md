@@ -34,14 +34,55 @@ A collection of Python exercises focused on improving programming fluency, logic
 - Inspect unfamiliar data structures using `type()` and `print()`.
 - Use descriptive variable names and consistent formatting.
 
-### Progress
+---
+
+## Day 02 — Dictionary Operations and Frequency Counting
+
+### Problems Solved
+
+| No. | Problem | Concepts Practiced |
+|-----|---------|-------------------|
+| 05 | Product Inventory Analysis | Multiple-condition filtering, comprehensions, nested conditional expressions |
+| 06 | Word Frequency Counter | Dictionary operations, frequency counting, hash maps, maximum tracking |
+
+### Concepts Covered
+
+- Nested conditional expressions
+- Truthy and falsy values in conditional statements
+- Dictionary insertion and value updates
+- Dictionary membership checking using `in` and `not in`
+- Dictionary iteration using `.keys()`, `.values()` and `.items()`
+- Frequency counting using hash maps
+- Maximum value tracking and initialization
+- Handling ties using comparison operators
+- Time and space complexity of frequency counting
+
+### Key Takeaways
+
+- Non-empty collections are truthy regardless of the values they contain.
+- Dictionary keys are unique, and assigning an existing key overwrites its value.
+- Use dictionaries to maintain individual frequency counters.
+- Choose initial values based on the possible range of input data.
+- Use `>` to retain the first maximum and `>=` to retain the last maximum when handling ties with valid initialization.
+- Avoid unnecessary nested loops when dictionary lookups can simplify the solution.
+- Dictionary-based frequency counting has an average time complexity of O(n) and space complexity of O(k), where k is the number of unique elements.
+
+---
+
+## Overall Progress
 
 - [x] List and dictionary manipulation
 - [x] List comprehensions
 - [x] Dictionary comprehensions
 - [x] Conditional filtering and transformation
-- [ ] Frequency counting
+- [x] Nested conditional expressions
+- [x] Truthy and falsy values
+- [x] Dictionary operations and iteration
+- [x] Frequency counting
 - [ ] String manipulation
 - [ ] Sets and tuples
 - [ ] Functions and modular programming
 - [ ] Advanced nested data structures
+- [ ] Exception handling
+- [ ] File handling
+- [ ] Time and space complexity fundamentals
