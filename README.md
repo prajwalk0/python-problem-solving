@@ -103,6 +103,44 @@ A collection of Python exercises focused on improving programming fluency, logic
 
 ---
 
+## Day 04 — String Manipulation and Text Analysis
+
+### Problems Solved
+
+| No. | Problem | Concepts Practiced |
+|-----|---------|-------------------|
+| 08 | Text Analysis and Preprocessing | String manipulation, text normalization, punctuation removal, word frequency analysis |
+| 09 | Multiple Maximum Frequencies | Frequency counting, dictionary iteration, handling ties, conditional filtering |
+
+### Concepts Covered
+
+- String immutability
+- Built-in string methods such as `.lower()`, `.upper()`, `.strip()`, `.replace()`, `.split()` and `.join()`
+- Text normalization and punctuation removal
+- Applying sequential transformations while preserving intermediate results
+- Converting raw text into individual words
+- Word frequency analysis using dictionaries
+- Mapping unique words to their character lengths
+- Dictionary iteration and tuple unpacking
+- Identifying multiple elements with the same maximum frequency
+- Extracting elements that occur exactly once
+- Value equality (`==`) versus object identity (`is`)
+
+### Key Takeaways
+
+- Python strings are immutable, and string methods return new string values without modifying the original input.
+- Each preprocessing step should use the output of the previous step when transformations need to accumulate.
+- Lowercase normalization helps prevent different capitalizations of the same word from being counted separately.
+- Distinguish between string literals and variables when performing string operations.
+- Iterating directly over a dictionary returns its keys.
+- Use `.values()` when only values are required and `.items()` when both keys and values are needed.
+- Dictionary `.items()` returns a view of key-value pairs that can be unpacked during iteration.
+- Use `==` for value comparison and `is` for object identity comparison.
+- Store matching elements in a collection when multiple elements share the maximum frequency.
+- Finding all maximum-frequency elements using a frequency dictionary takes O(n) average time and O(k) space, where k is the number of unique elements.
+
+---
+
 ## Overall Progress
 
 - [x] List and dictionary manipulation
@@ -117,8 +155,13 @@ A collection of Python exercises focused on improving programming fluency, logic
 - [x] Single-pass minimum and maximum tracking
 - [x] Percentage distribution calculation
 - [x] String formatting using f-strings
-- [ ] Handling multiple elements with equal maximum frequencies
-- [ ] String manipulation and normalization
+- [x] Handling multiple elements with equal maximum frequencies
+- [x] String manipulation and normalization
+- [x] String immutability
+- [x] Basic text preprocessing
+- [x] Tuple unpacking during dictionary iteration
+- [x] Value equality and object identity
+- [ ] Mutable objects and shared references
 - [ ] Sets and tuples
 - [ ] Functions and modular programming
 - [ ] Advanced nested data structures
