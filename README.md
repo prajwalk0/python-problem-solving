@@ -69,6 +69,40 @@ A collection of Python exercises focused on improving programming fluency, logic
 
 ---
 
+## Day 03 — Server Log Analysis and Frequency Tracking
+
+### Problems Solved
+
+| No. | Problem | Concepts Practiced |
+|-----|---------|-------------------|
+| 07 | Server Log Analysis | Frequency counting, minimum and maximum tracking, conditional filtering, percentage calculation |
+
+### Concepts Covered
+
+- Applying frequency counting to server logs
+- Counting unique elements using dictionaries
+- Finding minimum and maximum frequencies without built-in functions
+- Tracking minimum and maximum values in a single traversal
+- Using positive infinity (`float("inf")`) for minimum initialization
+- Filtering dictionary entries using list comprehensions
+- Calculating percentage distributions using dictionary comprehensions
+- String formatting using f-strings
+- Identifying logical errors and edge cases
+- Analyzing time and space complexity
+
+### Key Takeaways
+
+- Avoid hardcoding initial values when the input range is unknown.
+- Use positive infinity to initialize minimum tracking for finite numerical values.
+- Use independent `if` statements when both conditions need to be evaluated.
+- Avoid shadowing Python built-in names such as `dict`, `list` and `str`.
+- Use descriptive and consistent variable names to prevent unintended behavior.
+- Correct output for a single dataset does not guarantee correct logic.
+- Verify algorithms using different input orders, identical values and single-element inputs.
+- Minimum and maximum tracking can be performed in a single traversal with O(k) time and O(1) auxiliary space, where k is the number of unique elements.
+
+---
+
 ## Overall Progress
 
 - [x] List and dictionary manipulation
@@ -79,7 +113,12 @@ A collection of Python exercises focused on improving programming fluency, logic
 - [x] Truthy and falsy values
 - [x] Dictionary operations and iteration
 - [x] Frequency counting
-- [ ] String manipulation
+- [x] Minimum and maximum tracking
+- [x] Single-pass minimum and maximum tracking
+- [x] Percentage distribution calculation
+- [x] String formatting using f-strings
+- [ ] Handling multiple elements with equal maximum frequencies
+- [ ] String manipulation and normalization
 - [ ] Sets and tuples
 - [ ] Functions and modular programming
 - [ ] Advanced nested data structures
