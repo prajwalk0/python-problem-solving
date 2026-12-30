@@ -141,6 +141,57 @@ A collection of Python exercises focused on improving programming fluency, logic
 
 ---
 
+## Day 05 — Document Validation and Nested Dictionaries
+
+### Problems Solved
+
+| No. | Problem | Concepts Practiced |
+|-----|---------|-------------------|
+| 10 | Document Cleaning and Validation | Nested dictionaries, whitespace handling, data validation, shallow copying, metadata preservation |
+
+### Additional Practice
+
+- Truthy and falsy values revision
+- String manipulation and Boolean evaluation
+- Nested dictionary access and modification
+- Mutable objects, shared references and shallow copying
+
+### Concepts Covered
+
+- Removing leading and trailing whitespace using `.strip()`
+- Understanding empty strings, whitespace-only strings and `None`
+- Boolean evaluation using `bool()` and `not`
+- Logical operators and short-circuit evaluation
+- Checking missing values using `is None` and `is not None`
+- Inspecting string representations using `repr()`
+- Accessing and modifying nested dictionaries
+- Understanding mutable objects and shared references
+- Shallow copying using `.copy()`
+- Preserving original data during transformations
+- Calculating word counts using `len()` and `.split()`
+- Constructing lists of nested dictionaries
+- Dictionary comprehensions over lists of dictionaries
+- Understanding `TypeError`, `KeyError` and logical errors
+
+### Key Takeaways
+
+- Whitespace-only strings are truthy until their whitespace is removed.
+- The `.strip()` method returns a string, including an empty string when no characters remain.
+- Use `not text.strip()` to identify empty or whitespace-only strings.
+- Use `is None` to identify missing values without incorrectly treating valid values such as `0` as missing.
+- Short-circuit evaluation can prevent invalid operations by skipping unnecessary conditions.
+- Assigning a mutable object to another variable creates a shared reference.
+- Shallow copying creates a new outer collection while retaining references to nested objects.
+- Copy nested dictionaries separately when their contents need to be modified independently.
+- Preserve original data by constructing new records during preprocessing.
+- Identify the data type at each level before accessing nested elements.
+- Lists are accessed using integer indices, while dictionaries are accessed using keys.
+- Iterate directly over a list of dictionaries to access individual records.
+- Use `.items()` when iterating through the key-value pairs of a dictionary.
+- Distinguish between runtime errors and logical errors when debugging.
+
+---
+
 ## Overall Progress
 
 - [x] List and dictionary manipulation
@@ -161,7 +212,14 @@ A collection of Python exercises focused on improving programming fluency, logic
 - [x] Basic text preprocessing
 - [x] Tuple unpacking during dictionary iteration
 - [x] Value equality and object identity
-- [ ] Mutable objects and shared references
+- [x] Boolean and short-circuit evaluation
+- [x] Missing value and whitespace validation
+- [x] Mutable objects and shared references
+- [x] Shallow copying
+- [x] Nested dictionary access and manipulation
+- [x] Document cleaning and validation
+- [x] Metadata preservation
+- [ ] Deep copying
 - [ ] Sets and tuples
 - [ ] Functions and modular programming
 - [ ] Advanced nested data structures
